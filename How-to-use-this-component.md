@@ -93,6 +93,8 @@ The easiest way to use this control is to use the nuget package manager and down
     </rc:RibbonControl>
   </rc:RibbonWindow>
 ```
+This gives you this result : ![2019-06-17_19-58-47](https://user-images.githubusercontent.com/16206389/59625742-6202eb80-913a-11e9-8641-874ee673c71c.gif)
+
 8. As well as the RibbonTabGroup is concerned, RibbonButton and RibbonLinearButton implement the `Command`property. The basic usage in a MVVM app is as such :
 ```xaml
 <rc:RibbonButton Text="Test3" IconPath="/Assets/RibbonIcons/favicon.png" Command={Binding myfunction} />
