@@ -65,6 +65,17 @@ The easiest way to use this control is to use the nuget package manager and down
               <rc:RibbonLinearButton Text="Test8" IconPath="/Assets/RibbonIcons/settings.png" />
               <rc:RibbonLinearButton Text="Test9" IconPath="/Assets/RibbonIcons/settings.png" />
             </StackPanel>
+            <v:RibbonComboButton IconPath="/Assets/RibbonIcons/settings.png" Text="Coller">
+                  <ComboBoxItem>ksdlfml</ComboBoxItem>
+                  <ComboBoxItem>ksdnvbl</ComboBoxItem>  
+                </v:RibbonComboButton>
+                <StackPanel>
+                  <v:RibbonSmallButtonHGroup>
+                    <v:RibbonSmallButton IconPath="/Assets/RibbonIcons/settings.png" ToolTip.Tip="A small tooltip" />
+                    <v:RibbonSmallButton IconPath="/Assets/RibbonIcons/settings.png"  />
+                    <v:RibbonSmallButton IconPath="/Assets/RibbonIcons/settings.png"  />
+                  </v:RibbonSmallButtonHGroup>  
+                </StackPanel>
           </rc:RibbonTabGroup>
         </StackPanel>
       </rc:RibbonTab>
