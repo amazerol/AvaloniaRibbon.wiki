@@ -6,6 +6,7 @@ The easiest way to use this control is to use the nuget package manager and down
 <Application.Styles>
   ... 
   <StyleInclude Source="avares://AvaloniaRibbon/Config/RibbonStyles.xaml"/>
+  <StyleInclude Source="avares://AvaloniaRibbon/Config/RibbonThemeColor.xaml"/>
 </Application.Styles>
 ```
 3. In your `MainWindow.xaml`, add the following lines in the top part of the file :
