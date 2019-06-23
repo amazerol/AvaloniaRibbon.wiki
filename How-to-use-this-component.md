@@ -5,12 +5,7 @@ The easiest way to use this control is to use the nuget package manager and down
 ```xaml
 <Application.Styles>
   ... 
-  <StyleInclude Source="avares://AvaloniaRibbon/Views/RibbonControl.xaml"/>
-  <StyleInclude Source="avares://AvaloniaRibbon/Views/RibbonTab.xaml"/>
-  <StyleInclude Source="avares://AvaloniaRibbon/Views/RibbonWindow.xaml"/>
-  <StyleInclude Source="avares://AvaloniaRibbon/Views/RibbonButton.xaml"/>
-  <StyleInclude Source="avares://AvaloniaRibbon/Views/RibbonTabGroup.xaml"/>
-  <StyleInclude Source="avares://AvaloniaRibbon/Views/RibbonLinearButton.xaml"/>
+  <StyleInclude Source="avares://AvaloniaRibbon/Config/RibbonStyles.xaml"/>
 </Application.Styles>
 ```
 3. In your `MainWindow.xaml`, add the following lines in the top part of the file :
