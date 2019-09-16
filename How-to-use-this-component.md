@@ -1,11 +1,11 @@
-The easiest way to use this control is to use the nuget package manager and download RibbonControl (currently this is mentionned as not stable because it has to use a nightly build of Avalonia - This will be corrected when the next stable version of Avalonia comes).
+The easiest way to use this control is to use the nuget package manager and download RibbonControl.
 
 1. Create a project which will make use of the control.
 1. Add the following lines in your `App.xaml` :
 ```xaml
 <Application.Styles>
   ... 
-  <StyleInclude Source="avares://AvaloniaRibbon/Config/RibbonStyles.xaml"/>
+  <StyleInclude Source="avares://AvaloniaRibbon/Config/RibbonTemplates.xaml"/>
   <StyleInclude Source="avares://AvaloniaRibbon/Config/RibbonThemeColor.xaml"/>
 </Application.Styles>
 ```
